@@ -25,10 +25,10 @@ st.set_page_config(page_title="Customer Churn Prediction", layout="wide")
 st.title("📊 Telco Customer Churn Prediction")
 
 # اختيار الموديل
-model_choice = st.selectbox("اختر الموديل:", list(models.keys()))
+model_choice = st.selectbox("Choice the model:", list(models.keys()))
 model = models[model_choice]
 
-st.markdown("### أدخل بيانات العميل:")
+st.markdown("### Enter the customer data:")
 
 # ======================
 # إدخالات المستخدم
